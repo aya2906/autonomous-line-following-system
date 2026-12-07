@@ -1,0 +1,5 @@
+{
+  "vision": {"lower_hsv": [0, 0, 0], "upper_hsv": [180, 255, 75], "roi_top_ratio": 0.52, "min_area": 180},
+  "pid": {"kp": 0.85, "ki": 0.015, "kd": 0.18, "output_limit": 1.0},
+  "robot": {"base_speed": 0.55, "max_speed": 1.0, "wheel_base": 0.22, "dt": 0.05}
+}
